@@ -21,7 +21,3 @@ The jar contains everything (JavaFX and Jackson). It is built for the operating 
 
 Creates `dist\Daily Planner\Daily Planner.exe` with its own Java runtime. Copy the whole
 `Daily Planner` folder anywhere, and pin or shortcut the .exe.
-
-### Optional: a real installer (.exe / .msi)
-Install the WiX Toolset (https://wixtoolset.org), then run jpackage with `--type exe` (or `msi`)
-and `--win-shortcut --win-menu` instead of `--type app-image`.
